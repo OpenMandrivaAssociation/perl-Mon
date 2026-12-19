@@ -2,10 +2,10 @@
 Summary:	Perl-Mon module
 Name:		perl-%{modname}
 Version:	0.11
-Release:	19
+Release:	20
 License:	GPLv2
 Group:		Development/Perl
-Url:		https://www.kernel.org/software/mon/
+Url:		https://metacpan.org/release/Mon
 Source0:	ftp://ftp.kernel.org/pub/software/admin/mon/%{modname}-%{version}.tar.bz2
 BuildArch:	noarch
 BuildRequires:	make
